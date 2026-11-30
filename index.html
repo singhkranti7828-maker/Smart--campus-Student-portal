@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus | Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🎓 Smart Campus</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#notes">Notes</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#events">Events</a>
+        <a href="#todo">To-Do</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome to Smart Campus</h1>
+        <p>Everything a student needs, in one place.</p>
+        <a href="#dashboard" class="btn">Explore Dashboard</a>
+    </div>
+</section>
+
+<section id="dashboard" class="section">
+    <h2>Student Dashboard</h2>
+    <p class="subtitle">Your academic information at a glance</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>📚 Study Notes</h3>
+            <p>Access your study materials.</p>
+            <a href="#notes">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>📅 Timetable</h3>
+            <p>Check your daily classes.</p>
+            <a href="#timetable">View</a>
+        </div>
+
+        <div class="card">
+            <h3>🎉 College Events</h3>
+            <p>Stay updated with events.</p>
+            <a href="#events">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>✅ To-Do List</h3>
+            <p>Manage your daily tasks.</p>
+            <a href="#todo">Manage</a>
+        </div>
+    </div>
+</section>
+
+<section id="notes" class="section light">
+    <h2>Study Notes</h2>
+    <p class="subtitle">Find your subject materials</p>
+
+    <input type="text" id="noteSearch"
+    placeholder="Search subject..." class="search">
+
+    <div class="cards" id="notesContainer">
+        <div class="card note">
+            <h3>💻 Operating System</h3>
+            <p>Processes, Deadlocks, Memory Management.</p>
+            <button onclick="showNote('Operating System')">View Notes</button>
+        </div>
+
+        <div class="card note">
+            <h3>🐍 Python</h3>
+            <p>Variables, Loops, Functions and Arrays.</p>
+            <button onclick="showNote('Python')">View Notes</button>
+        </div>
+
+        <div class="card note">
+            <h3>🌐 Web Development</h3>
+            <p>HTML, CSS and JavaScript basics.</p>
+            <button onclick="showNote('Web Development')">View Notes</button>
+        </div>
+    </div>
+
+    <p id="noteMessage"></p>
+</section>
+
+<section id="timetable" class="section">
+    <h2>Class Timetable</h2>
+    <p class="subtitle">Your weekly class schedule</p>
+
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>OS</td>
+                <td>Python</td>
+                <td>DS</td>
+                <td>Maths</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Python</td>
+                <td>OS</td>
+                <td>DBMS</td>
+                <td>Maths</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>DS</td>
+                <td>DBMS</td>
+                <td>OS</td>
+                <td>Python</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Maths</td>
+                <td>OS</td>
+                <td>Python</td>
+                <td>DBMS</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>DBMS</td>
+                <td>DS</td>
+                <td>Maths</td>
+                <td>OS</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<section id="events" class="section light">
+    <h2>College Events</h2>
+    <p class="subtitle">Discover what's happening on campus</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>💡 Tech Fest</h3>
+            <p>Explore technology and innovation.</p>
+            <span>20 December 2026</span>
+        </div>
+
+        <div class="card">
+            <h3>🎤 Seminar</h3>
+            <p>Learn from experts and professionals.</p>
+            <span>25 December 2026</span>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Coding Competition</h3>
+            <p>Show your programming skills.</p>
+            <span>28 December 2026</span>
+        </div>
+    </div>
+</section>
+
+<section id="todo" class="section">
+    <h2>My To-Do List</h2>
+    <p class="subtitle">Organize your daily activities</p>
+
+    <div class="todo-box">
+        <input type="text" id="taskInput"
+        placeholder="Enter your task...">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </div>
+</section>
+
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p class="subtitle">We would love to hear from you</p>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p id="contactStatus"></p>
+</section>
+
+<footer>
+    <h3>🎓 Smart Campus</h3>
+    <p>Making Student Life Easier and Smarter.</p>
+    <p>© 2026 Smart Campus. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
